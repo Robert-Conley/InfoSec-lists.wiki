@@ -1,7 +1,7 @@
 ## Hacking
 
-https://github.com/Hack-with-Github/Awesome-Hacking/blob/master/README.md
-https://www.darknet.org.uk/
+[https://github.com/Hack-with-Github/Awesome-Hacking/blob/master/README.md](https://github.com/Hack-with-Github/Awesome-Hacking/blob/master/README.md)
+[https://www.darknet.org.uk/](https://www.darknet.org.uk/)
 
 
 
