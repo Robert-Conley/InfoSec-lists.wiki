@@ -1,3 +1,17 @@
+## Building a home sandbox lab
+
+[https://www.peerlyst.com/posts/home-lab-on-a-shoestring-dave-howe?utm_source=LinkedIn&utm_medium=Application_Share&utm_content=peerlyst_post&utm_campaign=peerlyst_shared_post](https://www.peerlyst.com/posts/home-lab-on-a-shoestring-dave-howe?utm_source=LinkedIn&utm_medium=Application_Share&utm_content=peerlyst_post&utm_campaign=peerlyst_shared_post)
+
+[https://www.alienvault.com/blogs/security-essentials/building-a-home-lab-to-become-a-malware-hunter-a-beginners-guide](https://www.alienvault.com/blogs/security-essentials/building-a-home-lab-to-become-a-malware-hunter-a-beginners-guide)
+
+[https://zeltser.com/build-malware-analysis-toolkit/](https://zeltser.com/build-malware-analysis-toolkit/)
+
+[https://umbrella.cisco.com/blog/blog/2015/06/16/deploy-your-own-cuckoo-sandbox/](https://umbrella.cisco.com/blog/blog/2015/06/16/deploy-your-own-cuckoo-sandbox/)
+
+[https://www.uhwo.hawaii.edu/cyber/building-a-vulnerability-malware-test-lab/](https://www.uhwo.hawaii.edu/cyber/building-a-vulnerability-malware-test-lab/)
+
+[https://blog.christophetd.fr/set-up-your-own-malware-analysis-lab-with-virtualbox-inetsim-and-burp/](https://blog.christophetd.fr/set-up-your-own-malware-analysis-lab-with-virtualbox-inetsim-and-burp/)
+
 ## Hacking
 
 [https://github.com/Hack-with-Github/Awesome-Hacking/blob/master/README.md](https://github.com/Hack-with-Github/Awesome-Hacking/blob/master/README.md)
