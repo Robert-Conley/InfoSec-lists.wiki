@@ -30,9 +30,10 @@ http://programming-motherfucker.com/become.html
 
 ## Online Sandboxes
 [https://reverse.it](https://reverse.it)
-[hybrid-analysis.com](hybrid-analysis.com)
 
-[zeltser.com/automated-malware-analysis/](zeltser.com/automated-malware-analysis/)
+[https://hybrid-analysis.com](https://hybrid-analysis.com)
+
+[zhttps://zeltser.com/automated-malware-analysis/](https://zeltser.com/automated-malware-analysis/)
 
 
 
