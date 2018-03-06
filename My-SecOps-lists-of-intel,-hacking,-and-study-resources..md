@@ -25,6 +25,7 @@ http://programming-motherfucker.com/become.html
 ## Online Sandboxes
 [https://reverse.it](https://reverse.it)
 [hybrid-analysis.com](hybrid-analysis.com)
+
 [zeltser.com/automated-malware-analysis/](zeltser.com/automated-malware-analysis/)
 
 
@@ -32,6 +33,7 @@ http://programming-motherfucker.com/become.html
 
 ## Hacking tools
 [https://github.com/Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking)
+
 [https://www.wordfence.com/blog/2017/04/tools-for-security-analysts/](https://www.wordfence.com/blog/2017/04/tools-for-security-analysts/)
 
 
