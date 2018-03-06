@@ -1,6 +1,7 @@
 My SecOps lists of intel, hacking, and study resources/links.
 
-List of all things security related.
+
+# List of all things security related.
 
 https://github.com/Hack-with-Github/Awesome-Hacking/blob/master/README.md
 https://www.darknet.org.uk/
